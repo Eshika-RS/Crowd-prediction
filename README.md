@@ -4,7 +4,7 @@ A small-scale trial (proof of concept) that shows **crowd, weather, and ride sta
 
 ## Live demo
 
-**Try it here:** [LIVE STREAMLIT LINK]([https://your-app-name.streamlit.app](https://crowd-prediction-8mpifqczpamzw9wylxfmtf.streamlit.app/))
+**Try it here:** [LIVE STREAMLIT LINK]((https://crowd-prediction-8mpifqczpamzw9wylxfmtf.streamlit.app/))
 
 > If the app has been idle, it may show a "wake up" button. Click it and wait about a minute.
 
